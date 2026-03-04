@@ -1,0 +1,109 @@
+/* Layout Container */
+.app-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 260px;
+  background-color: #c80f0f; /* Maroon */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 0;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.sidebar h2 {
+  padding: 0 1.5rem;
+  margin-bottom: 2rem;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 1rem;
+}
+
+/* Sidebar Navigation */
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar nav a {
+  cursor: pointer; /* Ensures the hand icon appears */
+  display: block;  /* Makes the whole row clickable */
+  padding: 12px 24px;
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar nav a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* Active Link State */
+.sidebar nav a.active {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: white;
+  border-left: 4px solid #ffcfcf; /* Light pink/white accent */
+  font-weight: 600;
+}
+
+/* Main Content Area */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f8fafc; /* Very light grey background for contrast */
+  overflow-y: auto;
+}
+
+/* Top Bar Styling */
+.top-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 2rem;
+  min-height: 64px;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  align-items: center;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-name {
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.btn-logout {
+  padding: 8px 16px;
+  border: 2px solid #ef4444;
+  border-radius: 6px;
+  background: white;
+  color: #ef4444;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-logout:hover {
+  background: #e63a3a;
+  color: white;
+}
+
+/* Report View Container */
+.report-container {
+  background: rgb(232, 241, 157);
+  padding: 2rem;
+  flex: 1;
+}

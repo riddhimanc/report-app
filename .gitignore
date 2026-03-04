@@ -1,0 +1,10 @@
+# .NET
+bin/
+obj/
+*.exe
+*.dll
+
+# Angular / Node
+node_modules/
+dist/
+.angular/

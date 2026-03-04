@@ -1,0 +1,25 @@
+<div class="login-container">
+  <div class="login-card">
+    <div class="logo-section">
+      <div class="app-icon">ABSA</div>
+      <h1>Flex Reporting Portal</h1>
+      <p>Secure Enterprise Access</p>
+    </div>
+
+    <div class="auth-action">
+      <div *ngIf="isLoading" class="loader-wrapper">
+        <div class="spinner"></div>
+        <p>Authenticating with Windows...</p>
+      </div>
+
+      <button *ngIf="!isLoading" (click)="tryWindowsAuth()" class="btn-windows">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M0 3.449L9.75 2.1V11.7H0V3.449zm0 17.101L9.75 21.9V12.3H0v8.25zM10.5 1.8L24 0v11.7H10.5V1.8zm0 20.4V12.3H24v11.7l-13.5-1.8z"/></svg>
+        Sign in with Windows
+      </button>
+    </div>
+    
+    <div class="footer-note">
+      Connected to: <strong>{{ domainName }}</strong>
+    </div>
+  </div>
+</div>

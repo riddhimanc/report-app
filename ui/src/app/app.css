@@ -1,0 +1,12 @@
+/* Highlights the currently selected report in the sidebar */
+.active-link {
+  color: #cc0000 !important; /* Change color to distinguish selection */
+  border-left: 4px solid #cc0000;
+  padding-left: 10px;
+  transition: all 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #0056b3 !important;
+  text-decoration: underline !important;
+}

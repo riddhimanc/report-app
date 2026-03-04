@@ -1,0 +1,28 @@
+@import "ag-grid-community/styles/ag-grid.css";
+@import "ag-grid-community/styles/ag-theme-alpine.css";
+
+ag-grid-angular {
+  height: 500px !important; /* Force a height */
+  width: 100%;
+  display: block;
+}
+.chart-wrapper {
+  min-height: 350px;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.sidebar-link {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background-color: #e2e8f0;
+}
